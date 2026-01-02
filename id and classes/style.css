@@ -1,0 +1,14 @@
+body{
+    background-color: black;
+}
+.block{
+    background-color: red;
+}
+
+.inline{
+    background-color: yellow;
+}
+
+#divnumber2{
+    color: white;
+}
